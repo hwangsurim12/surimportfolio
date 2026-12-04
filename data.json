@@ -10,7 +10,7 @@
     "detail": {
         "concept": {
           "overview": "스타벅스 브랜드 프로모션 모션그래픽 (약 26초)",
-          "tools": ["./images/Ae.png", "./images/Pr.png", "./images/Ai.png"],
+          "tools": ["./images/Ae.png", "./images/pr.png", "./images/Ai.png"],
           "intent": "일상의 여유·사람과의 연결·품질·지속가능한 가치를 담아 일상을 풍요롭게 하는 브랜드 이미지 전달",
           "visualMotion": {
             "keywords": ["Comfort", "Relaxation", "Quality", "Connection", "Eco-friendly"],
