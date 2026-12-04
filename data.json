@@ -1,0 +1,58 @@
+[
+  {
+    "id": "starbucks",
+    "title": "스타벅스 브랜드 영상",
+    "img": "./images/브랜드 프로모션 썸네일 사진.jpg",
+    "alt": "스타벅스 브랜드 영상 썸네일",
+    "ariaLabel": "스타벅스 브랜드 영상 상세정보 보기",
+    "overlayText": "→ 상세정보 보기",
+    "tags": ["#AfterEffect 사용", "#Kangol 영상 참고"],
+    "detail": {
+        "concept": {
+          "overview": "스타벅스 브랜드 프로모션 모션그래픽 (약 26초)",
+          "tools": ["./images/Ae.png", "./images/Pr.png", "./images/Ai.png"],
+          "intent": "일상의 여유·사람과의 연결·품질·지속가능한 가치를 담아 일상을 풍요롭게 하는 브랜드 이미지 전달",
+          "visualMotion": {
+            "keywords": ["Comfort", "Relaxation", "Quality", "Connection", "Eco-friendly"],
+            "description": "기하학적 도형·분할 프레임과 아웃라인 반복·마스크·확대 모션 활용"
+          }
+      },
+      "design": {
+        "fonts": ["나눔스퀘어라운드", "카페24 써라운드", "레코체"],
+        "colors": ["#00704A", "#362417", "#F2F2F2", "#7F7F7F", "#B58969", "#A8E6CF"]
+      },
+      "media": {
+        "videoSrc": "https://www.youtube.com/embed/90rmlgnIUh4?si=25T8oO3Xjugg9tUO",
+        "poster": "./images/브랜드 프로모션 썸네일 사진.jpg"
+      }
+    }
+  },
+  {
+    "id": "dior",
+    "title": "디올 쿠션 Ai 영상",
+    "img": "./images/디올 ai 영상 제작 썸네일 사진.jpg",
+    "alt": "디올 쿠션 Ai 영상 썸네일",
+    "ariaLabel": "디올 쿠션 Ai 영상 상세정보 보기",
+    "overlayText": "→ 상세정보 보기",
+    "tags": ["#Premiere 사용"],
+    "detail": {
+      "concept": {
+        "overview": "디올(Dior) 뷰티 AI 브랜드 필름 (약 15초) / 생성형 AI",
+        "tools": ["./images/Pr.png"],
+        "intent": "촉촉한 광채·밀착력 표현과 함께 \"나의 취향에 맞춰 선택하는 디올\"이라는 커스터마이징 무드 전달",
+        "visualMotion": {
+          "keywords": "비주얼 & 연출",
+          "description": "파스텔 핑크·화이트·블루 케이스 디테일 및 쿠션 텍스처 클로즈업, 윤기 있는 피부 글로우 표현과 밝은 대리석·자연광 공간 연출"
+        }
+      },
+      "design": {
+        "fonts": [],
+        "colors": ["#F7C6D4", "#FFFFFF", "#B9D4EC"]
+      },
+      "media": {
+        "videoSrc": "https://www.youtube.com/embed/GYoYAlAlWk0?si=MkbMxXy-7xGxZIgf",
+        "poster": "./images/디올 ai 영상 제작 썸네일 사진.jpg"
+      }
+    }
+  }
+]
