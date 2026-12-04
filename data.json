@@ -38,7 +38,7 @@
     "detail": {
       "concept": {
         "overview": "디올(Dior) 뷰티 AI 브랜드 필름 (약 15초) / 생성형 AI",
-        "tools": ["./images/Pr.png"],
+        "tools": ["./images/pr.png"],
         "intent": "촉촉한 광채·밀착력 표현과 함께 \"나의 취향에 맞춰 선택하는 디올\"이라는 커스터마이징 무드 전달",
         "visualMotion": {
           "keywords": "비주얼 & 연출",
