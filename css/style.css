@@ -88,9 +88,10 @@ html {
 }
 
 body {
-  background-color: var(--bg-page);
-  background-image: radial-gradient(rgba(43, 33, 26, 0.03) 1px, transparent 0);
-  background-size: 16px 16px;
+  /* background-color: var(--bg-page); */
+  /* background-image: radial-gradient(rgba(43, 33, 26, 0.03) 1px, transparent 0); */
+  background: url('../images/bg.jpg') repeat;
+  /* background-size: 16px 16px; */
   color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.6;
@@ -117,7 +118,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(245, 244, 240, 0.92);
+  /* background: rgba(245, 244, 240, 0.92); */
   backdrop-filter: blur(8px);
 }
 
