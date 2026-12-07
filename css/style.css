@@ -89,7 +89,7 @@ html {
 
 body {
   background-color: var(--bg-page);
-  background-image: url("./images/종이 질감_02.jpg");
+  background-image: radial-gradient(rgba(43, 33, 26, 0.03) 1px, transparent 0);
   background-size: 16px 16px;
   color: var(--ink);
   font-family: var(--font-sans);
